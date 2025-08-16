@@ -12,7 +12,7 @@ from telegram.ext import (
     filters,
 )
 
-TOKEN = "7459928555:AAFvhidjjjICV1lKhoaptGpnkx7UtA5jGkc"
+TOKEN = " "
 WARNINGS_FILE = "warnings.json"
 BANNED_WORDS_FILE = "a.txt"
 
